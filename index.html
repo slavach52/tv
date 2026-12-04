@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPTV плейлисты — постоянные ссылки</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1a1a1a; background: #fafafa; }
+  h1 { font-size: 24px; margin-bottom: 4px; }
+  .sub { color: #666; font-size: 14px; margin-bottom: 28px; }
+  .card { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 18px; margin-bottom: 16px; }
+  .card h2 { font-size: 16px; margin: 0 0 10px; }
+  code { display: block; background: #f2f4f6; padding: 12px; border-radius: 6px; font-family: Consolas, monospace; font-size: 13px; word-break: break-all; margin-bottom: 10px; }
+  .meta { font-size: 13px; color: #666; }
+  a { color: #0b62d4; }
+  .note { font-size: 13px; color: #8a5a00; background: #fff8e6; border-left: 3px solid #f0b400; padding: 12px; border-radius: 4px; margin-top: 24px; }
+</style>
+</head>
+<body>
+
+<h1>IPTV плейлисты</h1>
+<p class="sub">Постоянные ссылки. Обновляются автоматически каждые 4 суток.</p>
+
+<div class="card">
+  <h2>Советские мультфильмы</h2>
+  <code id="mults">.../docs/mults.m3u</code>
+  <p class="meta">376 мультфильмов с названиями и годами</p>
+</div>
+
+<div class="card">
+  <h2>Рыбалка, природа, туризм</h2>
+  <code id="nature">.../docs/nature.m3u</code>
+  <p class="meta">22 канала: рыбалка, природа, путешествия</p>
+</div>
+
+<div class="card">
+  <h2>Состояние обновления</h2>
+  <p class="meta" id="status">загрузка...</p>
+</div>
+
+<div class="note">
+  Ссылки не меняются. Вводите их в приставку один раз.
+  Подпись к видео обновляется автоматически, поэтому ничего вводить заново не нужно.
+</div>
+
+<script>
+  const base = location.origin + location.pathname.replace(/[^/]*$/, '');
+  const mults = base + 'mults.m3u';
+  const nature = base + 'nature.m3u';
+  document.getElementById('mults').textContent = mults;
+  document.getElementById('nature').textContent = nature;
+  fetch(base + 'status.txt').then(r => r.text()).then(t => {
+    document.getElementById('status').textContent = t;
+  }).catch(() => {
+    document.getElementById('status').textContent = 'статус недоступен';
+  });
+</script>
+
+</body>
+</html>
