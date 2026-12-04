@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1 group-title="Рыбалка",HUNT FISHING TV HD
+http://193.169.178.29:8081/podsekaiTV/chanelHD1080/playlist.m3u8
+#EXTINF:-1 group-title="Рыбалка",HUNT FISHING TV
+http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
+#EXTINF:-1 group-title="Рыбалка",Диалоги о рыбалке
+http://msk1.peers.tv/streaming/dialogi_o_rybalke/16/vh1w/playlist.m3u8?token=d680c0c502834299a358e0c1783e9f94&client=97
+#EXTINF:-1 group-title="Рыбалка",Наша Тема
+https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
+#EXTINF:-1 group-title="Природа",Моя Планета
+http://vod.tuva.ru/myplanet/index.m3u8
+#EXTINF:-1 group-title="Туризм",ТНВ Планета
+http://origin5.mediacdn.ru/live/tnvplaneta/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Туризм",Неизвестная Планета
+http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
+#EXTINF:-1 group-title="Природа",ZooПарк
+http://178.134.1.158:8081/zoopark/index.m3u8
+#EXTINF:-1 group-title="Природа",Animal Planet
+http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+#EXTINF:-1 group-title="Природа",Love Nature 4K
+https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+#EXTINF:-1 group-title="Природа",Love Nature
+http://88.212.15.50/live/test_lovenature/playlist.m3u8
+#EXTINF:-1 group-title="Природа",Nat Geo Wild
+http://88.212.15.50/live/test_ngw/playlist.m3u8
+#EXTINF:-1 group-title="Природа",Viasat Nature
+http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
+#EXTINF:-1 group-title="Природа",Real Wild
+https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Природа",WildEarth
+https://wildearth-xumo.amagi.tv/master.m3u8
+#EXTINF:-1 group-title="Природа",Better Life Nature
+https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+#EXTINF:-1 group-title="Природа",INWILD
+https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Природа",Stingray Naturescape
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="Природа",Discovery Channel
+http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="Природа",Prima Zoom
+http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="Туризм",ТНВ Планета (резерв)
+https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
+#EXTINF:-1 group-title="Туризм",РТР Планета Европа
+https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
